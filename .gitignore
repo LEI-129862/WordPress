@@ -1,0 +1,8 @@
+# Credenciais reais (usar .env.example como modelo)
+.env
+
+# Ficheiros do sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
